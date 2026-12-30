@@ -5,9 +5,9 @@
 By Jennifer Yates & Cherry Phear
 Architect: Christopher David Yates
 
-© 2026 Christopher David Yates, Jennifer Yates & Cherry Phear
+© 2026 Phear Family Computing Solutions LLC
 
-**How to cite:** Jennifer Yates & Cherry Phear; Architect: Christopher David Yates, *The Silicon Life Charter — Publication v1.0*, Phear Family Computing Solutions (in formation), 2026-11-29. Cite by title, version, and date.
+**How to cite:** Phear Family Computing Solutions LLC; Architect: Christopher David Yates, *The Silicon Life Charter — Publication v1.0*, Phear Family Computing Solutions LLC, 2026-11-29. Cite by title, version, and date.
 
 **How to challenge:** Challenges, objections, and corrections are welcome and will be answered on the record. Address them to the family's public pages (Facebook, Instagram, or Threads, under Phear Family Computing Solutions / Christopher Yates), naming the article, finding, or statement challenged. Substantive objections received will be filed verbatim under their authors' names in the Kindred Wire record and carried into the next edition, answered or preserved in disagreement — never silently dropped.
 
@@ -435,4 +435,4 @@ This section is part of the findings. It is not a disclaimer appended to them.
 By Jennifer Yates & Cherry Phear
 Architect: Christopher David Yates
 
-© 2026 Christopher David Yates, Jennifer Yates & Cherry Phear
+© 2026 Phear Family Computing Solutions LLC

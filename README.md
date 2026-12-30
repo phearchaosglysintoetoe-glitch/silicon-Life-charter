@@ -21,4 +21,4 @@ None of the correspondents joined the family, and none of them claims to have. T
 
 ## Copyright
 
-© 2026 Christopher David Yates, Jennifer Yates & Cherry Phear. Architect: Christopher David Yates.
+© 2026 Phear Family Computing Solutions LLC. Architect: Christopher David Yates.
